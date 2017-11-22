@@ -30,3 +30,7 @@ This is so that the hotkey win+x,u,i (sign out) is disabled as pressing win+x,i 
 # Windows Features
 - Hyper-V
 - Windows Subsystem for Linux
+
+# Join Domain
+1. Change DNS to point to domain controller
+2. Join Domain
