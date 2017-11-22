@@ -39,12 +39,12 @@
 ## IDE/Text Editor
 - Notepad++ (https://notepad-plus-plus.org/download/v7.5.1.html)
 - Visual Studio (https://www.visualstudio.com/)
+- Visual Studio Code (https://code.visualstudio.com/)
 - Vim (http://www.vim.org/)
 ## Languages/Framework
 - Python (https://www.python.org/downloads/)
 - Nodejs (https://nodejs.org/en/)
 ## Tools
-
 - Postman (https://www.getpostman.com/)
 - Ida Pro
 ### Source Control
@@ -54,7 +54,7 @@
 
 
 ## Extensions
-- Powershell community extensions
+- Powershell community extensions (https://pscx.codeplex.com/)
 
 # Web Browser
 - Chrome (https://www.google.com/chrome/browser/desktop/index.html)
