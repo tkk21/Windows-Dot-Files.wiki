@@ -1,9 +1,11 @@
-# Archive Extractor
+# Tools
 - 7zip (http://www.7-zip.org/download.html)
-
-# Display Calibrator
+- Locale Emulator (http://pooi.moe/Locale-Emulator/)
+## Display Calibrator
 - Spyder5 (http://www.datacolor.com/photography-design/product-overview/spyder5-family/)
 - Download link for spyder5pro 5.2 (http://support.datacolor.com/index.php?/Knowledgebase/Article/View/1672/153/spyder5pro-52-windows)
+## Password Manager
+- Keepass (https://keepass.info/download.html)
 
 # Chat
 - Discord (https://discordapp.com/)
@@ -16,10 +18,6 @@
 # Driver
 - Nvidia Driver (http://www.nvidia.com/Download/index.aspx)
 
-# Game Launcher
-- Steam
-- Blizzard
-
 # Media
 ## Video Player
 - MPC-HC (https://mpc-hc.org/) Discontinued
@@ -29,10 +27,13 @@
 ## Music Player
 - Default Windows stuff
 - MPC-HC
-
-# Password Manager
-- Keypass (https://keepass.info/download.html)
-
+## Game Launcher
+- Steam
+- Blizzard
+## Torrent
+- Deluge
+## Media Organization
+- Hydrus Network (https://hydrusnetwork.github.io/hydrus/)
 
 # Programming
 ## IDE/Text Editor
@@ -44,7 +45,7 @@
 - Nodejs (https://nodejs.org/en/)
 ## Tools
 - Git (https://git-scm.com/download/win)
-- Postman
+- Postman (https://www.getpostman.com/)
 - Ida Pro
 
 
@@ -53,3 +54,6 @@
 
 # Web Browser
 - Chrome (https://www.google.com/chrome/browser/desktop/index.html)
+
+# Misc
+
