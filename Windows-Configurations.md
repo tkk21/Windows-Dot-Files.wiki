@@ -1,5 +1,12 @@
 # Settings
 ## Taskbar
 - Replace Command Prompt with Windows PowerShell in the menu when I right-click the start button or press Windows key+X
-- Show taskbar buttons on: Taskbar where window is open
+- Show taskbar buttons on: "Taskbar where window is open"
 
+# File Explorer
+## Folder Options (View > Options)
+- Open File Explorer to: "This PC"
+- Uncheck "Show recently used files in Quick access" and "Show frequently used folders in Quick access"
+## Downloads Properties
+### Location
+- Change location to a HDD based path
