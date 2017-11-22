@@ -40,8 +40,8 @@
 - Visual Studio (https://www.visualstudio.com/)
 - Vim (http://www.vim.org/)
 ## Languages/Framework
-- Python
-- Nodejs
+- Python (https://www.python.org/downloads/)
+- Nodejs (https://nodejs.org/en/)
 ## Tools
 - Git (https://git-scm.com/download/win)
 - Postman
