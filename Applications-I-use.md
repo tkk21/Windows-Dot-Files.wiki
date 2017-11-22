@@ -49,6 +49,7 @@
 ## Tools
 - Postman (https://www.getpostman.com/)
 - Ida Pro
+- Putty
 ### Source Control
 - Git (https://git-scm.com/download/win)
 ### Terminal Emulator
