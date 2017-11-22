@@ -26,3 +26,7 @@ Get-AppxPackage *photo* | remove-AppxPackage
 User Configuration/AdministrativeTemplates/Start Menu and Taskbar/Remove Logoff on the Start Menu: Enabled
 
 This is so that the hotkey win+x,u,i (sign out) is disabled as pressing win+x,i (open powershell) can sometimes press it
+
+# Windows Features
+- Hyper-V
+- Windows Subsystem for Linux
