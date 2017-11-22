@@ -14,5 +14,5 @@
 # PowerShell
 ```powershell
 Set-ExecutionPolicy RemoteSigned
+Install-Module psreadline
 ```
-## Module
