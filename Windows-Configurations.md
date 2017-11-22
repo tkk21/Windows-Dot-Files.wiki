@@ -20,3 +20,6 @@ Install-Module psreadline
 ## Remove unnecessary programs
 ```powershell
 Get-AppxPackage *photo* | remove-AppxPackage
+
+# Group Policy
+User Configuration/AdministrativeTemplates/Start Menu and Taskbar/Remove Logoff on the Start Menu: Enabled
