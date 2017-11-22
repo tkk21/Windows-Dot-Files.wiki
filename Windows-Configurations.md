@@ -12,6 +12,7 @@
 - Change location to a HDD based path
 
 # PowerShell
+Run as admin
 ```powershell
 Set-ExecutionPolicy RemoteSigned
 Install-Module psreadline
