@@ -1,6 +1,7 @@
 # Tools
 - 7zip (http://www.7-zip.org/download.html)
 - Locale Emulator (http://pooi.moe/Locale-Emulator/)
+- ShareX
 ## Email
 - Just gmail for now
 ## Display Calibrator
