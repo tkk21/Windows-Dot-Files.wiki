@@ -1,6 +1,8 @@
 # Tools
 - 7zip (http://www.7-zip.org/download.html)
 - Locale Emulator (http://pooi.moe/Locale-Emulator/)
+## Email
+- Just gmail for now
 ## Display Calibrator
 - Spyder5 (http://www.datacolor.com/photography-design/product-overview/spyder5-family/)
 - Download link for spyder5pro 5.2 (http://support.datacolor.com/index.php?/Knowledgebase/Article/View/1672/153/spyder5pro-52-windows)
