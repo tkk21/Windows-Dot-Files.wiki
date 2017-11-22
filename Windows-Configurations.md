@@ -10,3 +10,9 @@
 ## Downloads Properties
 ### Location
 - Change location to a HDD based path
+
+# PowerShell
+```powershell
+Set-ExecutionPolicy RemoteSigned
+```
+## Module
