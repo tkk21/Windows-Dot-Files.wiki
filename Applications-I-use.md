@@ -1,7 +1,7 @@
 # Tools
 - 7zip (http://www.7-zip.org/download.html)
 - Locale Emulator (http://pooi.moe/Locale-Emulator/)
-- ShareX
+- ShareX (https://getsharex.com/)
 ## Email
 - Just gmail for now
 ## Display Calibrator
@@ -50,11 +50,11 @@
 ## Tools
 - Postman (https://www.getpostman.com/)
 - Ida Pro
-- Putty
+- Putty (http://www.putty.org/)
 ### Source Control
 - Git (https://git-scm.com/download/win)
 ### Terminal Emulator
-- cmder
+- cmder (http://cmder.net/)
 
 
 ## Extensions
