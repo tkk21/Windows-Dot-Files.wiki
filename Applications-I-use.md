@@ -2,6 +2,8 @@
 - 7zip (http://www.7-zip.org/download.html)
 - Locale Emulator (http://pooi.moe/Locale-Emulator/)
 - ShareX (https://getsharex.com/)
+## CLI Tools
+- Youtube-dl
 ## Email
 - Just gmail for now
 ## Display Calibrator
