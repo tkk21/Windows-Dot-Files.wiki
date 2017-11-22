@@ -17,3 +17,6 @@ Run as admin
 Set-ExecutionPolicy RemoteSigned
 Install-Module psreadline
 ```
+## Remove unnecessary programs
+```powershell
+Get-AppxPackage *photo* | remove-AppxPackage
