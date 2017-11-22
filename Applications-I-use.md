@@ -44,9 +44,13 @@
 - Python (https://www.python.org/downloads/)
 - Nodejs (https://nodejs.org/en/)
 ## Tools
-- Git (https://git-scm.com/download/win)
+
 - Postman (https://www.getpostman.com/)
 - Ida Pro
+### Source Control
+- Git (https://git-scm.com/download/win)
+### Terminal Emulator
+- cmder
 
 
 ## Extensions
