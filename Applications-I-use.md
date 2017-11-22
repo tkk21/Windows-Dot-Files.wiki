@@ -43,7 +43,7 @@
 - Python
 - Nodejs
 ## Tools
-- Git
+- Git (https://git-scm.com/download/win)
 - Postman
 - Ida Pro
 
