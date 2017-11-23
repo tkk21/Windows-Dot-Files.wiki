@@ -2,6 +2,7 @@
 - 7zip (http://www.7-zip.org/download.html)
 - Locale Emulator (http://pooi.moe/Locale-Emulator/)
 - ShareX (https://getsharex.com/)
+- WinDirStat (https://windirstat.net/)
 ## CLI Tools
 - Youtube-dl
 ## Email
