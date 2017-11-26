@@ -3,6 +3,7 @@
 - Locale Emulator (http://pooi.moe/Locale-Emulator/)
 - ShareX (https://getsharex.com/)
 - WinDirStat (https://windirstat.net/)
+- SumatraPDF (https://www.sumatrapdfreader.org/download-free-pdf-viewer.html)
 ## CLI Tools
 - Youtube-dl
 ## Email
