@@ -39,8 +39,6 @@
 - Blizzard
 ## Torrent
 - Deluge
-## Media Organization
-- Hydrus Network (https://hydrusnetwork.github.io/hydrus/)
 
 # Programming
 ## IDE/Text Editor
